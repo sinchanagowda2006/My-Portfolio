@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sinchana P — AI/ML Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <div class="logo"><span class="dot"></span> sinchana@portfolio:~$</div>
+    <nav class="navlinks">
+      <a href="index.html" class="active">~/home</a>
+      <a href="projects.html">~/projects</a>
+      <a href="about.html">~/about</a>
+      <a href="contact.html">~/contact</a>
+    </nav>
+    <button class="navtoggle" aria-label="Toggle menu">menu</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section style="padding-top:72px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;">
+    <div>
+      <span class="eyebrow">// Fullstack Developer</span>
+      <h1>Sinchana&nbsp;P</h1>
+      <p class="lead">Third-year B.Tech (AI &amp; ML) student who builds fullstack — training and fine-tuning models with PyTorch and LLM APIs on one side, shipping React/JS web apps on the other.</p>
+      <div class="btnrow">
+        <a href="projects.html" class="btn primary">View projects →</a>
+        <a href="contact.html" class="btn ghost">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="console" role="img" aria-label="Terminal animation showing a mock model training log">
+      <div class="console-bar"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span><span class="title">train.py — sinchana_model</span></div>
+      <div class="console-body">
+        <div class="console-line"><span class="prompt">$</span> python train.py --student sinchana_p</div>
+        <div class="console-line"><span class="prompt">›</span> loading dataset ................ done</div>
+        <div class="console-line"><span class="prompt">›</span> initializing model .............. done</div>
+        <div class="console-line"><span class="prompt">›</span> epoch 12/12 — loss: 0.041</div>
+        <div class="console-line"><span class="ok">✓ status: READY_TO_COLLABORATE</span><span class="cursor"></span></div>
+        <div class="lossbars">
+          <i style="height:95%"></i><i style="height:80%"></i><i style="height:68%"></i><i style="height:55%"></i>
+          <i style="height:42%"></i><i style="height:33%"></i><i style="height:24%"></i><i style="height:16%"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="metastrip">
+      <div><div class="k">Focus areas</div><div class="v">ML/DL · LLM APIs · Fullstack</div></div>
+      <div><div class="k">Core stack</div><div class="v">Python · PyTorch · React (Vite)</div></div>
+      <div><div class="k">Currently</div><div class="v">Web Dev &amp; Marketing @ Adventure Buddha</div></div>
+      <div><div class="k">Based in</div><div class="v">Bengaluru, India</div></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <span class="eyebrow">// what I work on</span>
+    <h2>Models on one side, interfaces on the other</h2>
+    <p class="lead" style="margin-top:8px;">The three lanes my work actually lives in — pulled straight from what I've shipped.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="card-head"><h3>AI / ML</h3><span class="tag">PyTorch · LLMs</span></div>
+        <p>Training, fine-tuning, and deploying ML/DL models, plus building on top of LLM APIs with prompt engineering.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Fullstack Dev</h3><span class="tag">React · REST</span></div>
+        <p>End-to-end web apps — HTML/CSS/JS and React (Vite) on the frontend, REST APIs and SQL underneath.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Marketing &amp; Leadership</h3><span class="tag">PR · Growth</span></div>
+        <p>Running a production website and digital marketing campaigns, and leading a student media &amp; PR team.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Sinchana P — built with HTML, CSS &amp; a lot of coffee</span>
+    <span>status: <span style="color:var(--ok)">online</span></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
